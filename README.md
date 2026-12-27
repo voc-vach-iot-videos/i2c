@@ -2,7 +2,7 @@
 
 Code và sơ đồ của video **Giới thiệu giao thức I2C** trên kênh Vọc Vạch IoT.
 
-▶ Xem video: (cập nhật sau khi đăng)
+▶ Xem video: https://www.youtube.com/watch?v=T5Q90H8TTZc
 
 ![Thumbnail](images/thumbnail.png)
 
